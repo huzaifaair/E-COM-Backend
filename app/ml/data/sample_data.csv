@@ -1,0 +1,1001 @@
+product_id,product_category,market_avg_price,competitor_count,product_condition,seller_rating,shipping_cost,seasonality,optimal_price
+PROD_0000,Fashion,80.57,19,Used - Good,4.8,46.22,1.12,64.94
+PROD_0001,Beauty,36.27,5,Used - Good,4.1,47.79,0.88,25.83
+PROD_0002,Home & Kitchen,105.5,17,Used - Good,3.3,7.34,0.97,77.35
+PROD_0003,Home & Kitchen,162.14,28,Refurbished,3.8,45.95,1.1,138.9
+PROD_0004,Books,19.66,15,Used - Like New,4.7,9.45,0.97,18.49
+PROD_0005,Fashion,83.28,34,Used - Like New,4.5,48.08,1.11,82.53
+PROD_0006,Sports,243.64,18,Used - Like New,4.1,41.21,0.98,207.01
+PROD_0007,Books,18.32,23,New,4.0,41.79,1.17,22.95
+PROD_0008,Books,30.53,12,Used - Like New,4.3,11.18,0.93,24.89
+PROD_0009,Home & Kitchen,180.24,7,Used - Good,3.4,30.04,0.92,108.35
+PROD_0010,Fashion,57.08,18,Used - Good,4.3,24.3,1.01,38.29
+PROD_0011,Beauty,35.68,32,New,3.6,31.14,0.92,33.67
+PROD_0012,Beauty,51.04,25,New,4.2,27.22,1.1,62.51
+PROD_0013,Beauty,53.42,7,Refurbished,4.9,10.71,1.09,48.74
+PROD_0014,Home & Kitchen,180.08,36,Refurbished,4.6,13.07,1.02,153.0
+PROD_0015,Sports,158.79,49,New,4.7,25.95,1.06,197.32
+PROD_0016,Home & Kitchen,147.83,28,Used - Good,4.1,22.4,1.07,103.63
+PROD_0017,Fashion,87.7,32,New,3.3,25.83,0.84,78.95
+PROD_0018,Electronics,367.99,9,New,4.3,34.31,1.19,509.46
+PROD_0019,Beauty,40.11,38,Used - Like New,3.1,21.44,0.95,31.34
+PROD_0020,Electronics,535.71,40,Used - Like New,4.1,38.95,1.18,581.31
+PROD_0021,Beauty,36.33,39,Used - Like New,4.7,18.47,0.92,30.58
+PROD_0022,Fashion,92.21,42,New,3.3,37.51,1.17,111.41
+PROD_0023,Beauty,47.39,46,Refurbished,3.8,39.65,1.05,37.58
+PROD_0024,Books,32.27,10,Used - Like New,4.0,12.2,1.11,30.55
+PROD_0025,Fashion,62.03,41,Used - Like New,4.7,30.14,0.88,51.56
+PROD_0026,Sports,146.37,9,Refurbished,4.3,26.0,0.86,95.55
+PROD_0027,Electronics,445.32,42,Used - Like New,3.0,7.79,1.13,419.78
+PROD_0028,Electronics,618.96,44,Used - Like New,4.6,42.04,0.83,483.12
+PROD_0029,Sports,155.5,11,Refurbished,3.1,9.61,0.85,97.73
+PROD_0030,Fashion,84.16,45,Refurbished,4.2,37.05,1.16,78.93
+PROD_0031,Home & Kitchen,109.67,47,New,3.8,44.09,1.03,119.73
+PROD_0032,Home & Kitchen,135.42,45,Used - Good,3.1,37.68,1.0,85.76
+PROD_0033,Beauty,43.07,42,New,4.4,49.65,0.9,45.15
+PROD_0034,Home & Kitchen,187.82,15,Used - Good,3.1,24.59,1.2,135.39
+PROD_0035,Home & Kitchen,113.07,36,Refurbished,4.2,33.61,0.94,82.56
+PROD_0036,Books,21.12,47,Used - Like New,4.2,49.5,0.96,18.87
+PROD_0037,Home & Kitchen,112.67,49,Used - Good,3.3,47.88,1.09,72.85
+PROD_0038,Electronics,570.2,5,Refurbished,4.4,22.79,0.85,398.66
+PROD_0039,Books,21.44,7,Used - Like New,4.8,16.93,1.02,20.61
+PROD_0040,Books,21.16,31,Used - Good,4.1,10.92,0.87,13.08
+PROD_0041,Beauty,63.49,33,New,4.1,29.41,1.03,73.31
+PROD_0042,Books,27.38,27,Used - Good,4.0,24.25,0.82,14.89
+PROD_0043,Sports,173.85,16,Refurbished,3.6,10.3,0.93,121.81
+PROD_0044,Books,24.52,12,Used - Like New,4.2,12.78,1.01,21.57
+PROD_0045,Fashion,58.96,31,Used - Like New,4.3,18.92,1.07,56.29
+PROD_0046,Fashion,82.84,37,Refurbished,4.4,40.55,0.84,57.82
+PROD_0047,Beauty,51.17,24,Used - Good,4.2,7.31,0.97,34.7
+PROD_0048,Fashion,80.47,45,Used - Like New,4.3,40.4,1.03,75.83
+PROD_0049,Fashion,59.74,13,Used - Like New,4.0,38.89,0.97,52.45
+PROD_0050,Home & Kitchen,192.2,32,Refurbished,4.7,38.91,0.97,150.76
+PROD_0051,Sports,216.66,15,Used - Good,4.9,30.14,0.96,152.61
+PROD_0052,Electronics,451.36,25,Used - Like New,4.9,41.09,1.17,489.0
+PROD_0053,Electronics,364.86,13,New,4.9,9.2,0.99,417.21
+PROD_0054,Home & Kitchen,183.8,45,New,4.6,38.04,0.82,181.94
+PROD_0055,Home & Kitchen,155.94,30,New,4.7,11.52,0.95,166.9
+PROD_0056,Home & Kitchen,110.53,7,Refurbished,4.3,48.42,0.83,78.61
+PROD_0057,Sports,175.28,27,Used - Like New,3.6,33.62,0.98,146.87
+PROD_0058,Home & Kitchen,138.51,32,Used - Good,3.8,10.33,1.15,104.63
+PROD_0059,Home & Kitchen,138.78,16,Refurbished,4.0,12.74,0.97,106.67
+PROD_0060,Books,26.58,36,Used - Good,3.2,16.15,1.19,19.33
+PROD_0061,Fashion,57.42,23,Used - Good,3.3,25.16,1.15,40.32
+PROD_0062,Sports,161.77,46,Used - Like New,3.4,38.4,1.0,134.6
+PROD_0063,Sports,221.73,46,Used - Like New,3.2,33.29,1.1,198.36
+PROD_0064,Sports,189.67,19,Used - Good,4.8,46.34,1.08,142.06
+PROD_0065,Sports,215.23,36,Used - Like New,3.0,25.75,1.18,209.91
+PROD_0066,Fashion,67.65,48,Used - Like New,4.5,14.57,0.89,57.03
+PROD_0067,Sports,213.31,21,New,4.1,37.56,1.15,266.69
+PROD_0068,Beauty,62.49,13,Refurbished,4.1,17.96,1.04,49.78
+PROD_0069,Beauty,46.5,11,Used - Like New,4.1,20.59,0.82,35.46
+PROD_0070,Beauty,52.94,7,Used - Good,4.6,26.97,0.8,29.59
+PROD_0071,Home & Kitchen,159.7,31,Used - Like New,3.3,41.02,1.13,153.68
+PROD_0072,Books,27.83,36,Used - Like New,4.5,36.32,1.06,25.75
+PROD_0073,Home & Kitchen,176.65,47,Used - Good,4.3,12.74,1.03,129.27
+PROD_0074,Electronics,431.48,33,New,3.1,36.81,0.89,400.83
+PROD_0075,Home & Kitchen,109.03,43,Used - Like New,3.2,33.49,0.96,85.1
+PROD_0076,Beauty,64.14,17,Used - Like New,4.6,33.41,1.03,60.52
+PROD_0077,Electronics,547.38,12,Used - Good,4.0,47.89,1.13,424.79
+PROD_0078,Books,29.2,27,New,4.7,17.48,1.05,36.09
+PROD_0079,Home & Kitchen,159.29,6,Used - Good,4.6,13.62,1.08,120.77
+PROD_0080,Electronics,456.43,32,Used - Good,4.5,24.26,0.86,261.94
+PROD_0081,Electronics,640.31,40,New,4.1,11.49,1.06,767.58
+PROD_0082,Fashion,79.76,25,Used - Good,3.2,25.74,0.84,39.76
+PROD_0083,Electronics,463.89,18,Used - Good,3.5,6.71,1.19,348.12
+PROD_0084,Sports,222.47,5,New,4.4,12.52,1.17,289.3
+PROD_0085,Sports,223.96,38,Used - Like New,4.9,48.45,1.15,248.56
+PROD_0086,Electronics,366.89,34,New,4.8,44.19,1.07,456.41
+PROD_0087,Electronics,526.44,8,Used - Good,4.4,33.48,1.17,440.26
+PROD_0088,Sports,197.15,16,Used - Like New,4.8,48.36,0.9,169.94
+PROD_0089,Books,26.06,8,Refurbished,4.4,48.3,0.89,18.4
+PROD_0090,Electronics,466.53,22,New,4.9,47.22,0.85,467.76
+PROD_0091,Fashion,85.24,42,Refurbished,3.9,6.18,0.89,58.9
+PROD_0092,Electronics,503.94,11,Used - Good,5.0,5.61,0.96,331.74
+PROD_0093,Beauty,46.85,8,Used - Like New,4.0,45.18,1.08,44.71
+PROD_0094,Electronics,599.84,5,New,4.4,27.92,1.04,689.13
+PROD_0095,Home & Kitchen,160.19,16,Used - Good,3.5,14.98,1.08,106.87
+PROD_0096,Fashion,98.84,43,Used - Like New,3.3,35.74,0.83,66.11
+PROD_0097,Fashion,78.4,34,Refurbished,3.9,12.91,1.16,66.46
+PROD_0098,Sports,168.68,13,Refurbished,3.1,29.69,1.07,133.9
+PROD_0099,Sports,204.64,40,Used - Like New,3.1,19.55,0.84,139.0
+PROD_0100,Sports,199.34,29,New,4.7,15.05,1.09,265.93
+PROD_0101,Books,23.15,19,Refurbished,4.3,47.76,1.17,20.58
+PROD_0102,Sports,244.54,31,Refurbished,5.0,26.83,1.05,213.27
+PROD_0103,Beauty,61.34,40,Used - Good,3.3,13.32,0.95,36.92
+PROD_0104,Electronics,579.93,5,New,4.7,34.03,0.88,567.73
+PROD_0105,Beauty,35.15,27,New,4.0,46.21,1.08,42.7
+PROD_0106,Home & Kitchen,155.84,30,Used - Good,3.1,12.98,1.17,108.9
+PROD_0107,Electronics,384.09,43,Used - Good,3.7,15.76,1.12,263.48
+PROD_0108,Sports,189.91,24,Used - Good,3.6,30.03,1.05,125.79
+PROD_0109,Sports,206.09,11,Used - Good,3.3,32.98,1.01,126.05
+PROD_0110,Home & Kitchen,158.56,44,Refurbished,3.2,47.25,0.81,89.11
+PROD_0111,Sports,143.19,48,Refurbished,3.1,18.14,0.83,101.25
+PROD_0112,Home & Kitchen,172.49,25,Refurbished,3.8,17.17,1.0,132.54
+PROD_0113,Electronics,628.24,19,Used - Like New,4.4,19.81,0.81,466.96
+PROD_0114,Sports,225.16,33,Used - Like New,4.8,29.25,1.0,209.2
+PROD_0115,Sports,219.63,12,New,4.6,48.02,1.05,270.3
+PROD_0116,Electronics,617.54,49,Used - Like New,4.9,20.28,0.83,463.13
+PROD_0117,Sports,222.27,43,New,3.3,40.43,0.94,214.26
+PROD_0118,Electronics,502.95,11,Refurbished,4.5,24.49,1.19,475.93
+PROD_0119,Home & Kitchen,135.25,10,New,4.9,29.47,1.11,187.16
+PROD_0120,Books,23.35,33,Refurbished,4.4,45.32,1.07,20.75
+PROD_0121,Fashion,65.07,34,Refurbished,3.1,7.31,1.19,55.57
+PROD_0122,Sports,146.81,28,Used - Good,3.9,24.93,1.08,102.97
+PROD_0123,Books,31.17,12,Used - Like New,3.6,19.22,1.0,27.13
+PROD_0124,Electronics,589.31,19,Refurbished,4.1,31.32,0.92,427.66
+PROD_0125,Electronics,468.08,34,Used - Like New,3.8,38.83,1.16,464.09
+PROD_0126,Books,23.65,35,New,3.3,35.62,0.94,22.18
+PROD_0127,Books,22.84,29,Used - Like New,4.1,18.2,0.92,18.55
+PROD_0128,Books,21.15,18,Used - Good,4.0,16.9,0.9,12.36
+PROD_0129,Sports,212.79,48,Refurbished,4.1,24.9,0.85,139.91
+PROD_0130,Fashion,76.05,33,New,4.7,33.31,1.07,94.84
+PROD_0131,Books,32.03,32,Used - Like New,3.0,6.18,1.01,25.52
+PROD_0132,Sports,245.19,26,Used - Good,4.5,46.1,1.02,170.78
+PROD_0133,Home & Kitchen,112.99,9,Used - Like New,4.2,25.13,1.01,100.31
+PROD_0134,Books,18.09,47,Used - Good,3.1,23.93,0.97,12.49
+PROD_0135,Sports,206.42,22,New,4.1,34.96,0.9,209.29
+PROD_0136,Electronics,417.85,41,New,3.1,29.9,0.94,383.23
+PROD_0137,Beauty,37.74,23,Refurbished,4.9,44.14,0.9,26.99
+PROD_0138,Beauty,51.03,25,Used - Like New,4.4,45.75,0.83,40.14
+PROD_0139,Electronics,413.27,46,New,4.3,6.19,0.87,405.87
+PROD_0140,Sports,175.3,33,Used - Good,3.4,36.28,0.94,97.5
+PROD_0141,Beauty,49.11,7,New,3.5,21.28,0.86,42.58
+PROD_0142,Sports,251.62,48,New,3.7,8.88,1.0,272.55
+PROD_0143,Sports,180.79,22,New,4.7,32.08,0.92,198.96
+PROD_0144,Beauty,46.97,11,Used - Good,4.9,29.33,1.15,36.89
+PROD_0145,Electronics,445.61,34,Refurbished,4.9,8.37,1.07,387.83
+PROD_0146,Beauty,54.8,22,New,4.1,16.3,0.98,57.1
+PROD_0147,Electronics,632.84,11,Refurbished,3.1,17.08,1.15,508.51
+PROD_0148,Home & Kitchen,137.1,45,Refurbished,3.9,36.82,0.91,95.9
+PROD_0149,Electronics,451.98,18,New,4.8,35.39,1.17,634.81
+PROD_0150,Home & Kitchen,164.47,40,New,4.3,21.02,1.13,212.23
+PROD_0151,Books,19.28,45,New,3.1,9.76,1.01,19.8
+PROD_0152,Beauty,37.6,11,Used - Like New,3.2,36.5,0.89,27.67
+PROD_0153,Fashion,89.32,47,Used - Good,4.8,16.56,0.84,54.89
+PROD_0154,Home & Kitchen,137.64,23,New,4.1,37.31,0.94,148.06
+PROD_0155,Sports,203.69,30,Refurbished,4.3,40.87,0.86,136.57
+PROD_0156,Electronics,569.63,24,Used - Good,3.9,48.7,0.85,302.9
+PROD_0157,Books,17.59,35,Refurbished,4.4,47.5,0.98,13.27
+PROD_0158,Beauty,39.49,12,Refurbished,4.3,15.64,0.85,25.89
+PROD_0159,Beauty,35.14,40,Refurbished,4.4,15.64,1.06,30.6
+PROD_0160,Fashion,103.22,49,New,3.1,21.5,1.19,126.91
+PROD_0161,Electronics,374.36,45,New,3.3,21.95,0.98,373.0
+PROD_0162,Beauty,45.3,14,Used - Good,3.1,32.72,0.81,26.23
+PROD_0163,Fashion,89.53,38,Used - Like New,4.7,26.51,0.88,74.06
+PROD_0164,Home & Kitchen,194.59,25,Used - Good,4.1,25.44,0.97,129.46
+PROD_0165,Sports,144.57,20,Refurbished,4.5,30.39,0.95,107.27
+PROD_0166,Fashion,71.74,26,Used - Like New,3.3,41.81,0.96,55.52
+PROD_0167,Home & Kitchen,120.07,10,New,4.4,11.16,0.83,114.66
+PROD_0168,Fashion,65.64,47,Used - Like New,4.2,40.71,1.05,59.1
+PROD_0169,Electronics,559.1,29,New,4.4,7.85,1.08,667.12
+PROD_0170,Fashion,103.81,46,Used - Good,4.2,41.95,0.95,64.42
+PROD_0171,Books,21.91,22,Used - Like New,3.3,29.25,0.94,17.02
+PROD_0172,Fashion,67.61,9,Used - Good,3.7,27.82,1.14,51.21
+PROD_0173,Sports,173.42,15,Used - Like New,3.7,19.72,0.88,131.78
+PROD_0174,Beauty,42.18,16,Refurbished,4.3,26.2,0.9,30.83
+PROD_0175,Fashion,85.71,17,Used - Good,4.9,44.24,0.85,50.16
+PROD_0176,Books,25.7,47,Refurbished,4.4,48.4,0.82,17.04
+PROD_0177,Electronics,431.88,10,Used - Like New,4.1,37.06,0.91,336.07
+PROD_0178,Beauty,47.07,5,Refurbished,4.3,21.71,0.88,32.45
+PROD_0179,Beauty,53.91,16,Used - Like New,3.5,37.17,0.98,42.75
+PROD_0180,Beauty,62.11,25,Refurbished,4.2,31.22,1.15,58.56
+PROD_0181,Home & Kitchen,107.26,40,Refurbished,4.1,44.33,0.91,76.34
+PROD_0182,Sports,227.99,40,Refurbished,3.6,41.88,0.96,155.86
+PROD_0183,Electronics,503.44,10,Refurbished,3.4,20.43,1.09,415.2
+PROD_0184,Fashion,73.28,10,Refurbished,4.3,27.2,1.19,69.25
+PROD_0185,Beauty,57.71,6,Used - Like New,4.5,47.15,0.81,42.12
+PROD_0186,Beauty,53.09,44,Refurbished,4.6,27.29,0.81,35.77
+PROD_0187,Beauty,38.03,5,Used - Good,4.1,7.74,0.95,25.71
+PROD_0188,Beauty,61.37,46,Used - Good,4.0,41.56,0.82,33.15
+PROD_0189,Home & Kitchen,123.13,42,Used - Like New,4.7,11.47,0.91,101.72
+PROD_0190,Home & Kitchen,151.76,22,New,4.0,11.86,0.85,147.06
+PROD_0191,Beauty,54.29,21,Used - Like New,3.6,7.6,0.98,45.53
+PROD_0192,Fashion,70.36,32,Refurbished,4.7,28.53,1.11,61.36
+PROD_0193,Sports,190.81,21,Used - Good,3.7,42.19,1.05,129.37
+PROD_0194,Sports,220.0,25,Refurbished,3.9,44.1,1.13,190.01
+PROD_0195,Books,22.96,37,Used - Like New,3.2,9.98,0.88,16.45
+PROD_0196,Beauty,44.45,12,New,4.1,8.17,1.17,58.0
+PROD_0197,Electronics,511.36,44,Used - Good,4.5,36.41,1.09,372.97
+PROD_0198,Fashion,98.35,14,Used - Like New,4.4,30.07,1.14,104.89
+PROD_0199,Electronics,449.84,11,Refurbished,4.5,33.83,1.05,387.18
+PROD_0200,Home & Kitchen,149.68,11,New,4.1,18.13,0.84,140.35
+PROD_0201,Home & Kitchen,108.92,12,New,3.2,13.98,0.99,115.77
+PROD_0202,Books,23.01,9,Used - Good,3.1,24.4,0.86,12.2
+PROD_0203,Books,25.42,47,Used - Like New,3.3,26.02,1.14,24.72
+PROD_0204,Beauty,44.16,39,Used - Like New,3.5,41.72,1.18,42.8
+PROD_0205,Fashion,74.71,7,New,3.9,8.05,1.16,96.37
+PROD_0206,Beauty,49.94,46,Used - Good,4.2,21.37,1.18,39.9
+PROD_0207,Fashion,66.01,7,Used - Good,4.1,15.57,0.83,39.28
+PROD_0208,Sports,242.6,19,Used - Like New,4.1,28.86,0.86,177.52
+PROD_0209,Home & Kitchen,147.67,40,Used - Good,3.4,43.98,1.07,97.15
+PROD_0210,Beauty,42.38,29,Refurbished,3.9,34.45,1.04,32.99
+PROD_0211,Sports,155.55,39,Used - Like New,5.0,19.2,0.86,128.58
+PROD_0212,Sports,146.79,26,Used - Like New,3.2,23.82,0.85,103.34
+PROD_0213,Electronics,603.29,29,Used - Good,3.6,40.81,0.84,321.23
+PROD_0214,Fashion,89.76,44,Refurbished,4.1,17.01,0.95,67.95
+PROD_0215,Fashion,73.85,22,Used - Like New,3.7,37.59,0.92,56.31
+PROD_0216,Home & Kitchen,105.45,30,Used - Like New,4.1,45.74,0.87,79.78
+PROD_0217,Beauty,50.1,20,Refurbished,3.3,31.74,1.18,44.73
+PROD_0218,Books,18.75,17,Used - Good,4.1,25.65,1.16,14.53
+PROD_0219,Beauty,47.89,35,New,3.8,22.03,1.0,49.86
+PROD_0220,Fashion,91.11,20,Used - Like New,3.5,24.13,1.18,86.81
+PROD_0221,Home & Kitchen,191.56,8,Refurbished,4.5,20.36,0.81,130.58
+PROD_0222,Electronics,445.47,40,Refurbished,3.2,37.83,1.16,356.01
+PROD_0223,Fashion,90.91,36,Used - Like New,3.8,49.71,1.13,89.91
+PROD_0224,Sports,219.72,20,Used - Like New,3.5,10.27,1.01,190.43
+PROD_0225,Books,31.56,11,Used - Good,4.3,42.72,0.84,17.66
+PROD_0226,Electronics,593.73,9,Used - Like New,3.2,9.94,1.01,467.17
+PROD_0227,Fashion,82.8,6,Used - Good,4.4,47.8,1.11,64.59
+PROD_0228,Home & Kitchen,179.14,21,Refurbished,3.6,7.93,1.08,146.95
+PROD_0229,Beauty,46.9,35,Used - Good,4.9,36.3,0.84,26.74
+PROD_0230,Sports,157.89,8,New,4.5,6.48,0.87,152.91
+PROD_0231,Electronics,510.24,19,Refurbished,4.5,22.92,0.83,341.14
+PROD_0232,Fashion,61.36,33,Used - Good,3.7,5.94,0.97,39.17
+PROD_0233,Sports,160.28,22,Used - Good,3.8,39.94,0.95,96.33
+PROD_0234,Beauty,42.01,27,Used - Good,4.4,47.31,0.93,26.31
+PROD_0235,Fashion,83.74,25,Used - Good,4.8,18.08,0.82,46.22
+PROD_0236,Beauty,49.97,21,Used - Good,3.2,28.58,1.06,31.29
+PROD_0237,Home & Kitchen,105.35,41,Used - Like New,3.9,14.5,1.12,99.13
+PROD_0238,Fashion,60.62,7,Used - Like New,4.2,46.21,1.09,59.88
+PROD_0239,Books,21.66,45,Used - Good,4.0,39.69,0.88,12.73
+PROD_0240,Fashion,82.68,38,New,4.9,24.06,0.97,96.66
+PROD_0241,Sports,172.73,47,Refurbished,3.8,33.43,1.05,134.54
+PROD_0242,Electronics,350.48,22,New,3.4,28.55,0.99,363.18
+PROD_0243,Books,30.85,47,Used - Good,3.3,47.76,0.98,18.34
+PROD_0244,Home & Kitchen,150.43,20,New,3.6,16.39,0.88,133.78
+PROD_0245,Home & Kitchen,177.72,22,Refurbished,4.1,23.52,0.88,119.38
+PROD_0246,Sports,176.9,18,Used - Like New,3.3,27.57,0.93,137.13
+PROD_0247,Home & Kitchen,189.21,11,Used - Good,3.2,19.36,1.04,114.94
+PROD_0248,Home & Kitchen,194.93,46,Used - Good,4.2,8.96,1.03,130.82
+PROD_0249,Electronics,565.33,19,Used - Good,3.6,19.1,1.13,395.23
+PROD_0250,Sports,142.8,45,Used - Like New,4.2,42.65,1.15,144.38
+PROD_0251,Fashion,76.31,40,New,3.2,35.24,1.13,91.67
+PROD_0252,Electronics,460.53,18,Used - Good,4.3,20.07,1.05,313.9
+PROD_0253,Beauty,37.1,42,New,3.1,42.26,0.85,30.69
+PROD_0254,Fashion,75.73,29,Used - Like New,3.1,7.43,0.82,52.41
+PROD_0255,Electronics,421.14,20,Used - Good,4.6,12.69,0.9,254.18
+PROD_0256,Books,20.12,37,Refurbished,3.7,24.25,1.03,15.9
+PROD_0257,Home & Kitchen,144.47,17,Refurbished,4.7,40.59,1.01,117.14
+PROD_0258,Home & Kitchen,113.51,43,Used - Like New,3.2,32.38,1.08,96.07
+PROD_0259,Books,25.32,49,New,3.7,5.11,0.86,23.43
+PROD_0260,Sports,176.05,36,New,3.3,42.66,0.91,163.3
+PROD_0261,Electronics,428.63,28,Refurbished,4.8,16.58,1.11,394.25
+PROD_0262,Fashion,95.41,35,Refurbished,3.4,38.89,0.84,57.39
+PROD_0263,Fashion,64.95,48,Refurbished,3.5,11.44,1.1,54.45
+PROD_0264,Beauty,51.4,23,Used - Like New,3.1,22.05,1.15,47.14
+PROD_0265,Books,28.03,49,Used - Like New,4.0,22.23,0.94,24.07
+PROD_0266,Books,30.93,49,Refurbished,5.0,36.15,0.91,24.64
+PROD_0267,Sports,174.55,8,Used - Good,3.3,21.55,1.15,128.85
+PROD_0268,Beauty,44.73,42,Used - Like New,3.3,38.54,0.83,30.16
+PROD_0269,Beauty,36.67,49,New,4.6,31.22,1.18,47.82
+PROD_0270,Books,23.79,19,Used - Good,5.0,5.04,0.83,14.28
+PROD_0271,Electronics,554.45,39,Used - Like New,4.0,25.59,1.0,486.32
+PROD_0272,Beauty,36.36,25,Used - Good,4.2,19.31,1.09,27.64
+PROD_0273,Books,23.55,17,Refurbished,4.5,37.68,0.98,18.88
+PROD_0274,Fashion,93.98,13,Refurbished,4.2,43.49,1.19,88.81
+PROD_0275,Sports,215.4,9,New,4.6,18.53,0.96,243.7
+PROD_0276,Fashion,97.31,36,New,4.1,36.92,0.94,103.25
+PROD_0277,Beauty,54.92,34,Refurbished,3.5,32.84,0.99,40.03
+PROD_0278,Books,18.54,9,New,4.4,20.41,0.97,19.89
+PROD_0279,Books,28.96,21,Used - Like New,4.4,12.65,1.06,26.89
+PROD_0280,Books,23.48,49,Used - Like New,4.3,18.84,0.94,19.38
+PROD_0281,Sports,209.65,43,Used - Like New,4.0,32.88,0.87,153.84
+PROD_0282,Beauty,36.42,27,New,3.5,48.99,0.8,31.09
+PROD_0283,Sports,183.76,42,Refurbished,3.2,7.19,1.14,143.31
+PROD_0284,Electronics,548.58,48,Used - Good,4.3,27.81,0.8,312.88
+PROD_0285,Beauty,62.18,30,New,4.5,44.7,1.08,75.16
+PROD_0286,Fashion,79.98,6,Used - Like New,3.3,42.65,0.84,53.94
+PROD_0287,Electronics,545.89,22,New,3.3,47.96,0.85,465.77
+PROD_0288,Fashion,86.26,15,Used - Good,3.1,25.87,0.93,46.59
+PROD_0289,Beauty,38.82,22,New,4.9,44.54,1.1,52.56
+PROD_0290,Sports,183.12,46,New,4.1,20.74,1.08,216.2
+PROD_0291,Electronics,369.62,48,Used - Good,3.8,29.96,0.94,242.93
+PROD_0292,Books,28.36,6,New,4.2,5.66,1.2,38.42
+PROD_0293,Sports,161.79,38,New,4.7,15.02,0.92,179.89
+PROD_0294,Home & Kitchen,168.97,38,Used - Like New,3.2,12.34,0.93,134.62
+PROD_0295,Sports,183.7,10,Used - Like New,3.8,40.02,0.82,131.4
+PROD_0296,Electronics,562.59,19,Used - Good,4.2,35.75,0.98,366.98
+PROD_0297,Fashion,82.07,30,Used - Like New,4.7,22.75,1.05,77.79
+PROD_0298,Beauty,60.39,24,Used - Good,3.8,35.39,1.03,40.31
+PROD_0299,Home & Kitchen,117.51,40,Refurbished,3.8,36.34,1.19,104.21
+PROD_0300,Fashion,81.58,24,New,4.1,38.56,1.14,103.1
+PROD_0301,Fashion,61.46,48,Used - Like New,3.3,37.44,0.89,45.43
+PROD_0302,Beauty,48.48,42,New,4.6,35.26,1.14,65.59
+PROD_0303,Sports,152.85,32,New,3.7,13.18,0.92,144.85
+PROD_0304,Electronics,592.2,13,Used - Good,3.1,49.52,1.07,400.1
+PROD_0305,Sports,258.18,9,New,3.1,9.45,0.8,214.76
+PROD_0306,Books,22.59,8,Used - Good,4.1,38.55,0.88,12.79
+PROD_0307,Electronics,520.32,7,Used - Like New,3.5,25.05,0.98,417.55
+PROD_0308,Home & Kitchen,177.38,35,Used - Good,4.9,37.55,1.01,123.93
+PROD_0309,Fashion,70.83,41,Refurbished,3.6,41.75,1.15,60.28
+PROD_0310,Electronics,592.28,48,Refurbished,3.6,30.96,0.84,374.79
+PROD_0311,Beauty,61.03,6,New,4.6,21.53,0.83,58.3
+PROD_0312,Fashion,71.36,37,New,4.4,32.0,0.99,80.66
+PROD_0313,Books,31.97,35,New,3.3,14.93,1.03,35.17
+PROD_0314,Sports,161.42,43,New,4.9,34.95,1.13,210.61
+PROD_0315,Electronics,646.65,6,Used - Like New,4.6,26.45,1.04,612.95
+PROD_0316,Beauty,49.47,48,Refurbished,3.0,41.0,0.8,27.28
+PROD_0317,Home & Kitchen,191.59,27,Used - Good,4.0,48.59,1.07,135.03
+PROD_0318,Beauty,43.72,44,Used - Good,4.7,31.08,1.01,29.65
+PROD_0319,Books,28.97,11,Used - Good,4.2,26.86,0.97,19.64
+PROD_0320,Beauty,64.67,47,Refurbished,3.2,5.81,0.9,41.84
+PROD_0321,Electronics,611.07,15,Used - Like New,4.7,5.44,0.97,567.35
+PROD_0322,Home & Kitchen,132.34,13,Used - Like New,3.5,42.24,0.87,96.32
+PROD_0323,Books,28.46,24,Used - Like New,3.5,46.48,1.05,23.97
+PROD_0324,Sports,245.61,8,New,4.0,34.4,1.12,311.52
+PROD_0325,Beauty,58.39,44,Used - Like New,4.1,22.21,1.19,60.04
+PROD_0326,Home & Kitchen,152.12,22,New,4.5,33.33,0.91,164.07
+PROD_0327,Electronics,472.16,24,Used - Good,4.0,19.16,1.11,338.85
+PROD_0328,Electronics,566.83,36,New,4.1,6.0,0.87,561.46
+PROD_0329,Electronics,457.41,21,New,4.1,47.29,1.07,525.75
+PROD_0330,Home & Kitchen,154.79,30,Used - Like New,3.4,5.73,1.02,130.45
+PROD_0331,Beauty,43.4,20,Used - Like New,3.9,24.65,1.07,40.0
+PROD_0332,Sports,153.46,37,Used - Good,3.1,32.36,0.87,98.43
+PROD_0333,Books,28.6,9,Used - Like New,4.7,29.42,1.02,28.15
+PROD_0334,Sports,248.69,45,Used - Good,4.7,49.24,0.96,164.75
+PROD_0335,Home & Kitchen,147.11,16,New,4.6,15.01,1.05,169.96
+PROD_0336,Fashion,84.77,36,New,4.0,7.07,1.14,101.61
+PROD_0337,Beauty,56.18,39,Used - Good,4.1,27.01,0.87,32.23
+PROD_0338,Home & Kitchen,190.05,44,Used - Like New,4.1,37.98,1.17,198.15
+PROD_0339,Books,18.95,14,Refurbished,4.3,27.58,0.8,12.34
+PROD_0340,Home & Kitchen,111.2,30,Used - Like New,4.9,30.27,0.82,87.49
+PROD_0341,Beauty,43.66,37,Used - Good,3.7,24.81,1.17,34.51
+PROD_0342,Home & Kitchen,137.81,37,Used - Good,3.7,10.68,0.82,76.01
+PROD_0343,Electronics,537.21,47,Used - Like New,4.9,29.67,0.89,438.7
+PROD_0344,Beauty,53.37,17,New,4.6,25.07,1.07,64.83
+PROD_0345,Electronics,500.42,22,Used - Like New,3.5,23.31,1.0,438.03
+PROD_0346,Electronics,438.08,33,Used - Like New,4.1,41.51,1.15,431.22
+PROD_0347,Home & Kitchen,132.14,32,Used - Like New,4.1,19.55,1.16,131.14
+PROD_0348,Fashion,62.16,16,New,4.9,49.96,1.1,79.36
+PROD_0349,Beauty,46.19,5,Refurbished,4.4,31.87,0.98,35.53
+PROD_0350,Home & Kitchen,175.46,42,Used - Good,5.0,47.05,1.06,138.6
+PROD_0351,Books,28.7,19,Used - Like New,3.0,34.85,0.84,18.9
+PROD_0352,Sports,144.59,44,Used - Like New,4.4,23.86,0.8,104.24
+PROD_0353,Books,22.19,44,Refurbished,3.4,28.43,1.18,18.95
+PROD_0354,Beauty,53.65,47,Used - Good,5.0,9.54,1.08,41.68
+PROD_0355,Beauty,58.43,29,Refurbished,3.3,24.23,1.01,40.65
+PROD_0356,Books,32.01,28,Refurbished,4.2,34.81,1.11,27.94
+PROD_0357,Sports,232.29,27,Refurbished,4.6,38.23,0.93,175.0
+PROD_0358,Beauty,42.5,25,Used - Like New,3.2,19.86,0.85,29.02
+PROD_0359,Fashion,96.42,38,Used - Good,4.3,33.06,1.08,69.36
+PROD_0360,Electronics,609.94,44,Used - Good,3.0,27.29,0.89,328.42
+PROD_0361,Beauty,64.37,30,New,3.6,10.59,1.04,68.93
+PROD_0362,Books,20.01,10,Used - Like New,4.4,13.01,1.11,21.1
+PROD_0363,Books,31.14,32,New,4.4,26.53,1.07,37.33
+PROD_0364,Sports,164.09,25,Refurbished,3.8,28.88,0.93,113.19
+PROD_0365,Sports,173.18,47,Used - Like New,4.5,27.14,1.02,167.61
+PROD_0366,Books,18.93,28,Used - Like New,3.7,18.98,1.04,16.1
+PROD_0367,Books,21.26,10,New,3.4,7.88,1.15,24.3
+PROD_0368,Beauty,55.7,5,Used - Like New,4.7,11.43,0.99,53.75
+PROD_0369,Sports,215.24,40,Used - Good,4.4,5.35,1.12,171.09
+PROD_0370,Sports,220.71,45,Refurbished,3.5,42.13,1.01,167.49
+PROD_0371,Beauty,42.72,14,Used - Good,3.1,9.54,1.04,25.69
+PROD_0372,Books,27.73,39,Used - Good,3.3,19.99,1.06,18.65
+PROD_0373,Beauty,39.76,47,Refurbished,3.2,13.19,1.17,32.36
+PROD_0374,Home & Kitchen,159.47,44,New,3.8,19.8,0.81,134.6
+PROD_0375,Books,26.43,42,Refurbished,3.6,48.22,1.02,19.52
+PROD_0376,Electronics,566.26,27,Used - Good,3.8,31.09,1.05,383.82
+PROD_0377,Home & Kitchen,135.34,41,Used - Like New,3.4,49.8,1.07,118.08
+PROD_0378,Electronics,481.44,49,Used - Like New,3.3,20.4,0.83,333.11
+PROD_0379,Books,21.74,9,New,3.7,38.61,0.92,20.23
+PROD_0380,Books,24.41,21,Used - Like New,3.1,43.16,0.87,17.89
+PROD_0381,Sports,211.95,28,Refurbished,4.1,39.63,0.89,144.65
+PROD_0382,Books,28.44,36,Refurbished,3.3,47.37,1.16,24.58
+PROD_0383,Fashion,87.32,18,Used - Like New,4.2,9.66,1.2,98.19
+PROD_0384,Beauty,46.0,44,Used - Good,4.9,48.83,0.92,30.64
+PROD_0385,Sports,217.33,49,Used - Good,3.7,39.27,1.18,169.23
+PROD_0386,Sports,177.79,7,Used - Like New,4.6,13.09,0.9,154.41
+PROD_0387,Home & Kitchen,152.99,45,New,3.7,38.13,0.9,145.19
+PROD_0388,Fashion,62.38,28,Refurbished,3.0,23.32,0.97,40.53
+PROD_0389,Books,27.27,32,Refurbished,4.5,38.1,1.13,25.35
+PROD_0390,Electronics,359.98,10,Refurbished,3.2,8.0,0.97,240.81
+PROD_0391,Books,32.14,49,Used - Like New,3.9,47.2,1.0,28.57
+PROD_0392,Electronics,430.75,15,New,3.9,20.52,1.05,497.11
+PROD_0393,Books,21.59,17,Refurbished,4.4,28.76,1.07,18.69
+PROD_0394,Books,27.33,34,Used - Like New,3.5,46.81,0.98,23.22
+PROD_0395,Fashion,60.11,37,Refurbished,4.1,19.86,1.13,52.79
+PROD_0396,Electronics,556.87,32,Used - Good,3.3,39.43,0.84,282.09
+PROD_0397,Beauty,63.14,32,Used - Like New,3.6,8.51,1.09,59.26
+PROD_0398,Fashion,103.12,13,New,4.3,40.74,0.95,114.65
+PROD_0399,Home & Kitchen,164.16,30,Used - Like New,3.9,6.2,1.02,141.84
+PROD_0400,Beauty,56.56,6,Refurbished,3.1,23.7,0.8,33.59
+PROD_0401,Fashion,68.94,46,Used - Like New,4.3,37.39,1.17,75.66
+PROD_0402,Home & Kitchen,168.27,46,New,4.2,31.46,0.95,175.19
+PROD_0403,Electronics,626.73,25,Used - Good,3.2,30.72,0.88,349.19
+PROD_0404,Sports,181.17,29,New,3.9,5.41,1.1,212.44
+PROD_0405,Electronics,564.37,11,Used - Good,3.6,9.96,1.02,371.94
+PROD_0406,Beauty,54.56,36,Used - Like New,4.7,46.45,0.82,41.43
+PROD_0407,Home & Kitchen,163.54,13,New,4.6,28.49,0.89,162.68
+PROD_0408,Sports,238.35,40,Used - Good,4.4,19.14,1.18,189.03
+PROD_0409,Electronics,505.62,44,Used - Good,4.7,21.91,1.14,405.32
+PROD_0410,Home & Kitchen,159.61,22,Used - Good,3.7,22.56,0.83,80.95
+PROD_0411,Sports,223.83,26,Used - Like New,4.4,35.34,1.05,221.83
+PROD_0412,Books,28.71,17,Used - Good,3.2,26.24,1.01,16.96
+PROD_0413,Home & Kitchen,109.68,38,Used - Good,3.6,19.18,0.93,77.65
+PROD_0414,Books,26.11,45,New,4.8,10.7,0.8,25.87
+PROD_0415,Beauty,57.78,48,New,4.3,35.62,0.85,53.22
+PROD_0416,Electronics,505.3,13,Used - Good,3.6,31.69,1.08,361.17
+PROD_0417,Books,18.4,15,Used - Good,4.8,42.52,0.99,13.3
+PROD_0418,Home & Kitchen,145.07,27,Refurbished,4.2,42.87,1.05,124.23
+PROD_0419,Sports,253.65,29,Refurbished,4.7,12.28,0.91,184.3
+PROD_0420,Books,26.09,13,New,4.1,43.74,1.09,32.17
+PROD_0421,Sports,212.18,35,New,4.9,46.31,1.19,302.8
+PROD_0422,Home & Kitchen,109.99,19,Refurbished,3.5,35.63,0.9,74.89
+PROD_0423,Beauty,37.7,5,Used - Good,3.8,31.79,1.17,28.14
+PROD_0424,Fashion,94.06,42,Refurbished,3.2,5.59,1.07,74.91
+PROD_0425,Electronics,518.72,30,Refurbished,3.5,46.22,1.03,407.53
+PROD_0426,Sports,193.34,11,Used - Good,4.5,7.14,0.82,111.56
+PROD_0427,Fashion,56.01,37,New,3.2,27.07,1.18,66.36
+PROD_0428,Home & Kitchen,161.59,39,Refurbished,4.1,6.84,1.16,139.94
+PROD_0429,Fashion,60.57,19,Used - Good,3.4,11.47,1.03,39.64
+PROD_0430,Fashion,94.73,6,Refurbished,3.6,43.62,1.07,78.17
+PROD_0431,Beauty,54.05,35,Used - Like New,4.3,49.08,0.9,43.32
+PROD_0432,Fashion,65.8,49,Used - Like New,4.3,14.6,0.98,57.96
+PROD_0433,Sports,228.93,12,Used - Like New,3.1,8.29,0.87,159.63
+PROD_0434,Beauty,38.98,16,Refurbished,3.5,18.94,1.05,30.63
+PROD_0435,Sports,154.11,14,Refurbished,4.4,5.45,1.19,151.67
+PROD_0436,Sports,258.91,15,Used - Good,4.2,19.18,0.94,161.45
+PROD_0437,Home & Kitchen,125.37,9,Used - Like New,3.1,12.4,1.1,111.15
+PROD_0438,Fashion,75.82,25,Used - Good,4.9,18.39,1.05,59.68
+PROD_0439,Fashion,57.9,36,Used - Good,3.2,46.57,0.84,39.99
+PROD_0440,Fashion,98.44,31,New,3.7,28.86,0.94,102.32
+PROD_0441,Sports,219.82,41,New,4.2,41.21,0.83,201.6
+PROD_0442,Electronics,473.0,13,Refurbished,4.7,49.29,1.03,387.57
+PROD_0443,Books,30.2,32,Refurbished,4.6,46.68,1.12,27.87
+PROD_0444,Fashion,96.53,30,Refurbished,3.6,5.69,0.86,62.88
+PROD_0445,Fashion,70.22,48,Refurbished,4.1,37.59,1.04,55.31
+PROD_0446,Fashion,65.05,26,Used - Good,4.5,7.41,0.81,40.4
+PROD_0447,Beauty,40.18,11,Used - Good,4.2,12.01,0.91,25.47
+PROD_0448,Electronics,508.22,24,Refurbished,3.0,46.65,1.2,413.19
+PROD_0449,Sports,239.29,23,New,3.9,24.44,0.94,256.51
+PROD_0450,Books,18.93,49,New,4.2,42.97,0.92,18.88
+PROD_0451,Beauty,47.15,18,Refurbished,3.9,21.88,1.18,42.73
+PROD_0452,Electronics,561.28,23,New,3.4,8.39,0.86,497.31
+PROD_0453,Fashion,82.85,34,Used - Good,4.6,39.95,1.05,63.17
+PROD_0454,Home & Kitchen,136.0,42,New,3.4,23.91,1.16,171.41
+PROD_0455,Electronics,420.75,42,Refurbished,3.5,35.26,0.86,256.83
+PROD_0456,Fashion,68.04,25,Used - Good,4.4,27.03,1.09,51.48
+PROD_0457,Beauty,55.24,8,Used - Like New,4.0,46.47,1.07,52.04
+PROD_0458,Home & Kitchen,152.81,45,Used - Like New,4.1,27.21,1.01,132.66
+PROD_0459,Home & Kitchen,170.93,37,New,3.4,23.16,1.14,206.85
+PROD_0460,Fashion,71.0,37,Used - Like New,4.9,14.35,0.82,52.88
+PROD_0461,Beauty,57.32,27,Used - Good,3.9,10.99,0.91,35.09
+PROD_0462,Sports,230.89,39,Used - Good,4.6,6.48,1.02,160.98
+PROD_0463,Electronics,409.71,25,Used - Like New,3.2,8.94,1.17,404.27
+PROD_0464,Sports,209.0,20,New,3.5,9.28,0.86,187.68
+PROD_0465,Home & Kitchen,149.06,12,Used - Good,3.6,19.42,1.2,111.55
+PROD_0466,Beauty,52.91,49,Used - Good,4.9,29.55,1.18,44.33
+PROD_0467,Electronics,432.37,13,Refurbished,3.1,30.75,0.84,263.15
+PROD_0468,Books,26.48,37,Refurbished,4.7,31.02,0.97,21.92
+PROD_0469,Fashion,94.0,20,Used - Like New,4.6,28.02,0.91,79.02
+PROD_0470,Books,19.76,37,New,3.2,24.45,0.86,17.94
+PROD_0471,Beauty,48.4,24,New,4.7,27.26,1.15,63.03
+PROD_0472,Sports,192.89,48,Used - Like New,4.4,46.6,0.82,148.58
+PROD_0473,Books,22.61,15,Refurbished,3.3,15.2,1.02,16.51
+PROD_0474,Sports,185.58,27,New,3.6,42.04,0.9,176.75
+PROD_0475,Books,27.24,38,Refurbished,4.1,25.19,1.11,24.68
+PROD_0476,Electronics,594.88,44,Used - Like New,5.0,35.1,0.93,505.39
+PROD_0477,Beauty,49.07,46,Refurbished,4.5,49.89,0.92,36.59
+PROD_0478,Fashion,84.57,34,Used - Good,3.3,37.87,0.87,46.5
+PROD_0479,Sports,191.42,13,Refurbished,4.7,5.51,0.9,138.06
+PROD_0480,Electronics,390.65,32,Refurbished,4.3,33.71,1.12,331.48
+PROD_0481,Sports,222.02,47,Refurbished,4.1,35.24,1.16,195.35
+PROD_0482,Sports,184.85,17,Used - Good,3.6,43.48,0.83,103.51
+PROD_0483,Home & Kitchen,129.99,35,Used - Good,4.4,22.45,0.81,72.07
+PROD_0484,Electronics,499.28,41,Used - Like New,3.3,36.57,1.16,466.55
+PROD_0485,Sports,200.34,46,Used - Like New,4.2,13.2,1.03,184.09
+PROD_0486,Beauty,37.4,33,Used - Like New,4.0,10.44,0.97,31.98
+PROD_0487,Beauty,41.28,28,New,3.8,44.78,0.92,40.47
+PROD_0488,Books,31.39,15,Used - Like New,3.2,37.6,0.94,24.53
+PROD_0489,Beauty,57.3,37,Used - Good,3.7,5.11,1.01,35.49
+PROD_0490,Sports,231.12,32,Used - Like New,3.9,36.35,1.05,221.27
+PROD_0491,Home & Kitchen,110.93,21,Used - Good,3.2,10.44,1.01,75.66
+PROD_0492,Electronics,350.83,24,Used - Like New,4.9,21.03,0.89,284.61
+PROD_0493,Home & Kitchen,174.36,42,Used - Good,3.6,25.74,1.16,131.97
+PROD_0494,Books,28.86,38,Refurbished,4.2,16.66,0.87,19.96
+PROD_0495,Fashion,99.54,28,New,3.3,21.95,0.85,87.55
+PROD_0496,Sports,146.91,43,Refurbished,4.1,6.45,0.99,109.06
+PROD_0497,Beauty,62.07,16,Used - Like New,4.6,27.69,0.83,49.55
+PROD_0498,Beauty,52.64,13,Refurbished,4.1,23.62,1.1,43.71
+PROD_0499,Electronics,401.0,24,Used - Good,3.6,39.41,0.89,246.24
+PROD_0500,Electronics,503.83,21,Used - Good,4.2,6.08,1.08,372.87
+PROD_0501,Sports,210.1,9,New,3.5,30.85,1.19,272.71
+PROD_0502,Electronics,555.54,41,New,4.0,32.25,1.11,651.58
+PROD_0503,Beauty,49.07,30,New,4.0,11.38,0.8,41.48
+PROD_0504,Home & Kitchen,139.61,43,Refurbished,3.4,36.47,1.03,102.58
+PROD_0505,Beauty,62.99,19,Refurbished,3.9,35.66,1.2,58.22
+PROD_0506,Books,31.96,45,Used - Good,4.7,19.0,1.08,23.81
+PROD_0507,Home & Kitchen,158.59,8,Used - Good,4.4,46.11,1.08,115.3
+PROD_0508,Books,25.57,30,Used - Like New,4.6,26.46,0.9,20.86
+PROD_0509,Fashion,102.02,24,Used - Good,5.0,9.67,1.03,74.03
+PROD_0510,Sports,157.36,20,Refurbished,4.1,42.16,0.86,107.67
+PROD_0511,Home & Kitchen,139.13,35,Used - Like New,3.8,10.36,1.1,138.1
+PROD_0512,Electronics,472.02,32,Used - Good,3.5,12.76,1.03,308.68
+PROD_0513,Sports,253.47,42,New,4.6,42.58,0.93,277.28
+PROD_0514,Home & Kitchen,161.46,20,Refurbished,3.0,8.94,0.82,89.2
+PROD_0515,Electronics,632.46,8,Refurbished,3.7,8.39,0.81,382.46
+PROD_0516,Books,26.44,15,Used - Like New,4.5,11.11,0.87,20.34
+PROD_0517,Fashion,82.6,42,Refurbished,3.5,15.61,0.97,61.42
+PROD_0518,Fashion,81.91,19,New,3.0,34.02,0.81,69.69
+PROD_0519,Beauty,51.34,30,Refurbished,5.0,41.81,0.86,38.48
+PROD_0520,Beauty,53.56,35,Used - Good,3.9,48.94,0.82,27.56
+PROD_0521,Home & Kitchen,160.5,9,Refurbished,4.4,18.9,0.93,123.05
+PROD_0522,Books,30.55,16,Used - Like New,4.1,7.33,1.1,29.7
+PROD_0523,Beauty,59.49,47,Used - Good,4.0,19.33,1.17,47.21
+PROD_0524,Electronics,579.88,6,Refurbished,4.8,14.16,0.89,433.64
+PROD_0525,Sports,148.26,16,Refurbished,3.2,39.59,1.09,115.52
+PROD_0526,Electronics,589.9,40,New,4.4,12.1,1.17,752.21
+PROD_0527,Electronics,401.93,26,New,3.1,6.39,1.02,406.82
+PROD_0528,Books,26.81,42,Used - Good,3.2,27.22,0.96,15.24
+PROD_0529,Home & Kitchen,174.09,28,Used - Good,5.0,21.1,0.88,111.09
+PROD_0530,Sports,142.42,29,New,4.6,35.16,0.84,141.99
+PROD_0531,Books,23.22,33,Used - Like New,3.4,35.68,1.15,23.07
+PROD_0532,Electronics,407.52,46,Used - Like New,4.8,28.91,1.0,402.64
+PROD_0533,Home & Kitchen,194.14,7,Refurbished,3.5,24.37,1.14,161.28
+PROD_0534,Fashion,80.67,19,Refurbished,4.3,15.44,0.8,51.18
+PROD_0535,Beauty,59.9,27,New,3.1,34.03,1.12,69.69
+PROD_0536,Books,22.66,44,New,3.7,17.53,0.91,21.49
+PROD_0537,Fashion,59.45,17,New,4.8,40.56,0.98,68.49
+PROD_0538,Home & Kitchen,106.15,39,Used - Like New,3.6,39.49,1.17,108.58
+PROD_0539,Electronics,406.28,38,Refurbished,4.1,36.8,0.92,277.57
+PROD_0540,Fashion,58.24,17,Used - Good,4.9,12.98,0.83,41.75
+PROD_0541,Home & Kitchen,120.68,48,New,4.9,37.21,1.05,148.09
+PROD_0542,Fashion,94.91,14,New,4.9,44.33,1.17,136.81
+PROD_0543,Fashion,90.73,22,Used - Good,3.7,31.39,0.88,52.43
+PROD_0544,Sports,211.64,18,New,3.6,42.86,1.02,227.65
+PROD_0545,Fashion,68.97,43,Used - Good,3.6,17.54,1.14,49.93
+PROD_0546,Sports,234.46,48,Refurbished,4.6,30.47,1.11,222.35
+PROD_0547,Home & Kitchen,116.53,47,New,3.1,18.5,1.13,133.13
+PROD_0548,Home & Kitchen,106.73,45,Used - Like New,4.1,5.12,0.81,73.7
+PROD_0549,Beauty,45.06,8,Refurbished,3.1,37.63,0.89,28.67
+PROD_0550,Sports,214.98,33,Refurbished,3.8,43.92,1.05,166.31
+PROD_0551,Sports,252.86,24,Used - Like New,4.7,5.96,0.87,195.92
+PROD_0552,Electronics,584.92,29,Refurbished,3.3,13.75,1.06,441.4
+PROD_0553,Home & Kitchen,183.83,20,Used - Like New,3.0,8.5,0.95,145.77
+PROD_0554,Electronics,477.34,39,New,3.5,24.58,0.83,419.75
+PROD_0555,Fashion,89.08,38,Used - Good,3.1,44.87,1.03,55.63
+PROD_0556,Books,18.68,14,Refurbished,4.7,27.0,1.06,15.68
+PROD_0557,Beauty,49.98,29,New,3.0,24.11,0.86,44.94
+PROD_0558,Books,20.14,43,Refurbished,3.1,13.09,0.88,12.99
+PROD_0559,Sports,148.78,36,Used - Good,3.6,40.67,1.12,108.47
+PROD_0560,Fashion,91.96,14,Used - Like New,4.3,10.69,1.1,91.11
+PROD_0561,Home & Kitchen,127.74,32,Refurbished,4.8,21.85,1.14,120.29
+PROD_0562,Beauty,61.15,25,Used - Good,3.5,14.27,0.88,35.34
+PROD_0563,Fashion,62.66,28,New,4.0,19.85,1.17,77.9
+PROD_0564,Sports,194.83,37,Used - Like New,3.5,26.45,0.96,156.81
+PROD_0565,Fashion,84.19,45,Used - Like New,4.9,43.85,0.82,63.26
+PROD_0566,Home & Kitchen,157.51,45,Used - Like New,4.8,36.71,1.0,149.19
+PROD_0567,Fashion,59.35,49,Refurbished,5.0,29.49,0.8,41.38
+PROD_0568,Beauty,43.21,29,New,4.4,17.25,1.11,54.19
+PROD_0569,Home & Kitchen,187.71,17,New,4.1,27.98,0.97,200.92
+PROD_0570,Sports,174.74,11,New,3.2,49.13,0.94,165.66
+PROD_0571,Books,28.36,24,Used - Good,3.2,7.06,0.81,14.37
+PROD_0572,Electronics,498.86,40,New,4.7,14.7,1.16,653.14
+PROD_0573,Home & Kitchen,147.45,6,New,3.3,48.03,1.09,165.22
+PROD_0574,Books,18.71,11,Used - Good,5.0,38.95,0.91,12.04
+PROD_0575,Sports,176.07,25,Refurbished,3.2,9.57,0.92,117.79
+PROD_0576,Books,31.85,17,Used - Like New,3.2,21.95,0.94,25.19
+PROD_0577,Books,31.47,24,Used - Good,4.0,17.94,0.95,19.4
+PROD_0578,Beauty,56.37,40,Used - Good,4.9,30.84,0.97,39.17
+PROD_0579,Beauty,59.26,30,New,4.9,6.89,0.95,68.46
+PROD_0580,Fashion,83.4,15,Used - Like New,3.4,33.92,0.9,60.72
+PROD_0581,Sports,222.85,21,New,3.2,7.81,1.08,237.05
+PROD_0582,Sports,181.88,11,Used - Good,3.7,41.07,1.13,130.04
+PROD_0583,Books,31.04,38,New,3.7,44.56,0.9,30.98
+PROD_0584,Beauty,36.46,15,Used - Like New,3.6,13.8,1.05,33.16
+PROD_0585,Sports,177.3,33,New,4.3,19.08,1.17,243.58
+PROD_0586,Beauty,62.43,30,Used - Good,4.6,13.64,1.06,46.44
+PROD_0587,Fashion,85.32,12,Refurbished,4.6,49.6,1.12,79.42
+PROD_0588,Home & Kitchen,109.77,19,Used - Like New,3.8,37.63,1.13,111.24
+PROD_0589,Sports,214.64,17,Used - Like New,3.5,43.28,1.17,212.16
+PROD_0590,Sports,196.96,25,Used - Good,4.6,19.89,0.9,129.76
+PROD_0591,Electronics,511.95,30,Used - Good,3.4,28.22,0.91,277.28
+PROD_0592,Home & Kitchen,128.29,39,Refurbished,3.1,15.18,1.08,99.22
+PROD_0593,Home & Kitchen,184.18,36,New,3.6,37.39,0.97,198.41
+PROD_0594,Sports,243.71,18,Used - Good,4.9,17.95,0.88,156.03
+PROD_0595,Electronics,368.78,32,Refurbished,3.6,36.93,1.18,322.13
+PROD_0596,Fashion,63.44,36,Used - Like New,4.1,27.22,1.11,62.6
+PROD_0597,Beauty,64.05,9,Used - Like New,3.6,48.92,1.07,57.13
+PROD_0598,Sports,165.34,46,Used - Good,4.0,45.45,1.13,122.34
+PROD_0599,Beauty,61.2,13,New,3.4,40.6,0.84,50.98
+PROD_0600,Fashion,84.93,17,Used - Good,3.3,10.9,0.88,46.34
+PROD_0601,Fashion,61.63,35,Refurbished,4.8,43.97,1.09,55.98
+PROD_0602,Electronics,546.42,33,Used - Good,3.2,48.37,0.85,287.94
+PROD_0603,Electronics,406.72,16,Used - Good,3.8,23.76,1.03,276.17
+PROD_0604,Books,19.94,35,Used - Like New,4.0,12.24,0.86,15.37
+PROD_0605,Electronics,548.51,23,Used - Good,4.2,38.37,1.18,434.39
+PROD_0606,Beauty,53.04,42,Refurbished,4.6,34.59,1.11,46.81
+PROD_0607,Sports,237.46,11,Used - Like New,3.1,5.23,0.9,181.17
+PROD_0608,Beauty,59.0,40,Used - Good,3.4,34.0,0.93,35.39
+PROD_0609,Electronics,385.09,15,Used - Like New,3.7,28.31,1.0,333.23
+PROD_0610,Beauty,41.41,18,Used - Good,3.0,34.14,1.14,28.67
+PROD_0611,Electronics,489.39,16,New,3.8,44.77,0.83,455.87
+PROD_0612,Fashion,94.97,8,Refurbished,4.2,35.89,1.19,86.31
+PROD_0613,Sports,182.16,31,Used - Good,4.8,40.07,1.01,135.41
+PROD_0614,Home & Kitchen,175.93,22,Refurbished,3.6,47.3,1.17,159.9
+PROD_0615,Fashion,84.64,21,New,4.8,39.6,1.1,113.82
+PROD_0616,Sports,167.91,34,Refurbished,4.4,33.04,1.15,157.56
+PROD_0617,Books,26.92,37,Used - Like New,4.4,22.5,1.14,27.39
+PROD_0618,Sports,223.69,39,New,4.7,40.41,0.97,255.0
+PROD_0619,Electronics,552.38,36,Used - Like New,3.2,49.0,0.85,368.83
+PROD_0620,Books,18.33,18,Used - Good,4.2,25.23,0.87,13.06
+PROD_0621,Beauty,60.22,8,Used - Like New,3.8,28.34,1.0,50.62
+PROD_0622,Sports,179.28,44,Used - Like New,4.6,47.7,1.03,166.73
+PROD_0623,Sports,157.1,12,Used - Good,4.7,38.55,0.89,101.58
+PROD_0624,Books,23.58,12,New,3.9,26.64,1.02,25.63
+PROD_0625,Books,28.82,42,Refurbished,4.8,21.36,1.03,23.77
+PROD_0626,Home & Kitchen,167.92,15,Used - Good,4.4,34.04,0.94,110.64
+PROD_0627,Books,32.38,21,New,4.4,14.45,1.18,41.78
+PROD_0628,Fashion,101.52,44,Refurbished,4.4,7.97,0.98,78.29
+PROD_0629,Books,22.81,25,New,4.6,31.84,0.84,21.58
+PROD_0630,Beauty,35.79,5,Refurbished,4.7,49.32,0.95,28.73
+PROD_0631,Fashion,85.33,10,Used - Good,4.0,6.5,0.98,54.6
+PROD_0632,Electronics,399.99,44,Used - Like New,3.3,40.2,0.99,322.02
+PROD_0633,Fashion,85.56,42,Refurbished,4.7,6.36,1.15,79.0
+PROD_0634,Home & Kitchen,155.11,36,Refurbished,4.5,17.88,0.8,99.86
+PROD_0635,Electronics,371.92,41,Used - Like New,4.8,22.23,1.11,374.08
+PROD_0636,Books,24.5,36,New,3.9,30.06,0.86,23.03
+PROD_0637,Home & Kitchen,170.95,49,Used - Like New,4.0,23.45,1.0,147.33
+PROD_0638,Books,28.38,12,Used - Good,3.9,15.29,1.03,19.76
+PROD_0639,Sports,171.95,37,Used - Like New,3.2,18.66,0.83,117.1
+PROD_0640,Home & Kitchen,168.35,29,Used - Good,3.9,7.48,0.87,98.34
+PROD_0641,Home & Kitchen,139.09,29,Used - Good,3.7,14.52,0.95,83.85
+PROD_0642,Electronics,640.35,42,Used - Good,4.0,44.23,1.09,481.44
+PROD_0643,Beauty,48.48,29,New,3.3,25.02,1.14,59.48
+PROD_0644,Home & Kitchen,174.14,37,Used - Like New,3.7,45.33,0.81,117.38
+PROD_0645,Beauty,48.09,42,New,4.0,30.14,0.91,46.72
+PROD_0646,Books,19.46,7,New,3.5,16.37,0.91,18.98
+PROD_0647,Home & Kitchen,158.79,10,Used - Like New,3.7,47.8,1.17,157.79
+PROD_0648,Home & Kitchen,186.34,35,Used - Like New,3.6,6.25,0.88,138.87
+PROD_0649,Sports,233.72,47,New,3.0,45.58,0.82,195.69
+PROD_0650,Sports,145.94,5,Refurbished,4.4,10.52,1.04,115.77
+PROD_0651,Books,22.23,15,Used - Good,3.3,6.84,0.97,12.99
+PROD_0652,Electronics,415.68,7,Refurbished,3.5,46.84,0.9,284.45
+PROD_0653,Sports,251.22,8,New,4.5,12.19,0.96,273.1
+PROD_0654,Home & Kitchen,188.87,14,New,3.4,30.34,0.96,197.05
+PROD_0655,Fashion,89.6,49,Refurbished,4.2,16.49,0.8,54.78
+PROD_0656,Books,30.06,39,New,4.5,10.92,1.13,38.2
+PROD_0657,Fashion,68.92,7,Used - Good,4.9,38.27,1.16,54.6
+PROD_0658,Fashion,72.73,16,Used - Good,4.6,37.73,1.04,52.56
+PROD_0659,Beauty,54.41,11,Used - Good,4.7,46.32,1.14,41.77
+PROD_0660,Electronics,642.06,26,Refurbished,3.4,35.28,1.06,492.84
+PROD_0661,Sports,184.64,10,Used - Good,4.6,26.16,0.84,104.28
+PROD_0662,Home & Kitchen,128.82,45,Refurbished,4.2,8.53,1.2,119.6
+PROD_0663,Beauty,36.33,29,Refurbished,3.9,30.99,1.18,33.04
+PROD_0664,Electronics,437.47,18,Used - Good,3.1,10.69,1.0,254.91
+PROD_0665,Home & Kitchen,134.7,31,Refurbished,3.9,22.0,1.19,118.78
+PROD_0666,Electronics,649.26,26,New,3.0,13.91,1.2,799.65
+PROD_0667,Beauty,62.44,46,Refurbished,5.0,18.81,1.03,54.17
+PROD_0668,Fashion,98.04,15,Refurbished,4.5,20.4,1.08,81.0
+PROD_0669,Electronics,355.15,32,New,3.1,9.92,1.01,353.75
+PROD_0670,Fashion,62.09,16,Used - Like New,3.9,43.02,0.98,51.73
+PROD_0671,Books,17.61,40,New,4.6,33.39,0.88,17.38
+PROD_0672,Books,32.28,47,Used - Like New,4.3,19.9,0.99,29.22
+PROD_0673,Home & Kitchen,187.62,28,Used - Good,4.5,18.54,0.84,107.1
+PROD_0674,Fashion,58.67,29,New,4.4,48.75,0.99,69.41
+PROD_0675,Books,23.63,12,Used - Good,4.3,39.67,0.94,15.72
+PROD_0676,Sports,154.33,14,Used - Like New,4.6,8.53,0.89,127.12
+PROD_0677,Electronics,601.42,21,Used - Like New,4.2,7.19,0.93,504.91
+PROD_0678,Fashion,97.14,49,Refurbished,4.1,48.59,1.18,88.81
+PROD_0679,Fashion,60.8,14,New,4.4,11.29,1.09,77.81
+PROD_0680,Sports,190.18,26,Used - Like New,3.2,34.96,0.86,138.97
+PROD_0681,Electronics,613.35,19,New,3.9,21.17,0.86,580.12
+PROD_0682,Fashion,74.9,39,Used - Like New,4.3,37.48,0.84,55.12
+PROD_0683,Home & Kitchen,155.68,9,Used - Good,4.7,48.03,0.93,96.98
+PROD_0684,Beauty,47.89,25,Used - Good,3.7,23.62,0.93,29.55
+PROD_0685,Sports,217.18,30,New,4.7,10.47,1.04,261.18
+PROD_0686,Beauty,54.35,29,Used - Good,4.6,32.17,1.09,42.33
+PROD_0687,Fashion,87.7,22,Used - Good,4.2,27.01,1.17,69.69
+PROD_0688,Beauty,59.86,28,Refurbished,4.3,24.47,1.08,49.47
+PROD_0689,Electronics,351.87,28,Refurbished,3.2,38.47,0.96,238.72
+PROD_0690,Sports,251.89,46,Used - Like New,3.5,14.25,1.13,248.35
+PROD_0691,Beauty,42.7,33,Used - Like New,3.1,27.95,1.04,35.62
+PROD_0692,Books,26.59,36,Used - Like New,4.6,20.35,0.95,23.73
+PROD_0693,Home & Kitchen,135.06,11,New,3.4,40.83,1.17,161.19
+PROD_0694,Books,19.88,24,Refurbished,4.0,13.07,0.83,12.4
+PROD_0695,Home & Kitchen,181.52,8,Refurbished,4.3,41.7,0.96,137.09
+PROD_0696,Home & Kitchen,139.07,8,New,4.2,31.38,1.15,176.93
+PROD_0697,Beauty,52.61,44,New,3.9,37.13,0.91,52.64
+PROD_0698,Home & Kitchen,187.79,26,Refurbished,4.6,18.66,1.19,186.42
+PROD_0699,Electronics,599.47,6,Used - Like New,4.2,19.16,0.93,479.63
+PROD_0700,Sports,224.43,17,Used - Like New,3.7,8.41,1.19,224.83
+PROD_0701,Sports,231.74,11,Used - Like New,4.5,49.38,0.98,212.83
+PROD_0702,Electronics,593.74,17,Refurbished,3.9,7.65,0.8,354.83
+PROD_0703,Beauty,47.03,30,New,4.3,36.87,0.82,41.46
+PROD_0704,Beauty,61.58,22,New,4.0,42.37,1.03,71.42
+PROD_0705,Electronics,440.53,12,New,3.0,26.07,1.12,504.34
+PROD_0706,Beauty,46.15,40,Used - Good,4.0,49.87,1.2,35.63
+PROD_0707,Books,19.38,24,Used - Good,3.4,34.87,0.88,12.28
+PROD_0708,Electronics,534.96,19,New,3.6,23.92,1.2,660.13
+PROD_0709,Home & Kitchen,184.62,25,Used - Good,4.7,19.03,0.92,123.31
+PROD_0710,Books,20.17,14,Used - Like New,4.2,11.28,1.09,19.86
+PROD_0711,Electronics,643.37,16,Used - Good,3.1,6.14,0.85,327.73
+PROD_0712,Fashion,68.52,14,New,4.3,33.87,0.91,68.36
+PROD_0713,Beauty,47.37,30,Used - Like New,3.1,24.48,0.84,32.31
+PROD_0714,Books,26.93,11,Used - Good,3.4,32.85,0.84,14.67
+PROD_0715,Beauty,45.37,32,Refurbished,4.8,48.81,0.85,33.08
+PROD_0716,Electronics,596.03,29,Refurbished,3.4,15.75,1.18,496.89
+PROD_0717,Beauty,49.07,8,Used - Like New,4.1,12.84,1.14,48.48
+PROD_0718,Home & Kitchen,158.44,47,Refurbished,3.5,32.33,1.13,126.48
+PROD_0719,Fashion,95.84,41,Used - Like New,3.6,18.79,1.19,93.9
+PROD_0720,Fashion,90.87,42,New,4.6,28.44,1.08,115.22
+PROD_0721,Sports,253.4,7,Used - Like New,3.7,28.99,0.96,200.01
+PROD_0722,Sports,243.56,6,Refurbished,3.6,16.81,0.93,172.51
+PROD_0723,Home & Kitchen,132.2,13,Refurbished,3.1,15.76,0.81,77.45
+PROD_0724,Books,27.94,27,Used - Good,3.1,46.13,1.01,17.43
+PROD_0725,Fashion,77.21,9,Refurbished,4.9,19.37,0.84,52.4
+PROD_0726,Beauty,46.93,34,New,4.5,33.46,1.1,60.54
+PROD_0727,Books,31.54,24,Used - Like New,4.3,7.23,1.04,29.65
+PROD_0728,Books,22.77,47,Used - Good,3.4,39.41,0.93,12.75
+PROD_0729,Home & Kitchen,107.22,18,Refurbished,3.9,20.92,0.94,77.22
+PROD_0730,Electronics,500.61,30,Used - Good,3.2,9.97,0.85,247.41
+PROD_0731,Home & Kitchen,135.83,33,Used - Good,3.8,23.99,0.99,90.24
+PROD_0732,Sports,220.95,37,Refurbished,4.9,10.74,1.06,187.05
+PROD_0733,Electronics,513.1,11,New,4.6,33.11,1.06,628.51
+PROD_0734,Home & Kitchen,148.22,15,New,4.6,42.63,0.9,151.78
+PROD_0735,Beauty,45.29,42,Used - Like New,4.7,34.84,1.04,43.17
+PROD_0736,Fashion,87.45,9,Used - Good,3.9,20.53,1.14,65.99
+PROD_0737,Sports,258.28,11,Used - Good,3.2,26.94,1.0,160.1
+PROD_0738,Books,24.01,45,New,4.4,26.16,0.88,24.51
+PROD_0739,Books,21.87,41,Refurbished,4.7,6.37,0.9,15.91
+PROD_0740,Beauty,47.61,18,Used - Like New,3.1,35.51,1.08,42.95
+PROD_0741,Electronics,572.72,45,New,4.5,43.47,0.81,530.22
+PROD_0742,Sports,234.93,47,Used - Good,3.6,38.89,0.92,139.42
+PROD_0743,Electronics,497.73,35,Refurbished,4.4,49.13,1.05,408.46
+PROD_0744,Beauty,35.34,26,New,3.4,24.28,1.07,38.18
+PROD_0745,Electronics,385.75,18,New,5.0,24.38,1.19,534.61
+PROD_0746,Electronics,373.15,12,Used - Like New,3.0,36.25,0.99,302.39
+PROD_0747,Electronics,628.06,42,New,4.1,5.03,0.93,625.81
+PROD_0748,Electronics,442.52,26,Used - Good,3.5,47.0,0.89,245.46
+PROD_0749,Sports,148.69,21,New,3.4,32.13,0.8,118.33
+PROD_0750,Electronics,587.72,46,Refurbished,4.3,36.19,0.91,439.32
+PROD_0751,Fashion,94.08,22,Refurbished,3.6,23.21,1.14,82.0
+PROD_0752,Electronics,604.76,23,Used - Good,4.1,36.12,0.8,311.55
+PROD_0753,Books,22.13,25,Refurbished,3.7,43.39,1.17,20.14
+PROD_0754,Beauty,57.3,29,Used - Good,3.1,33.39,1.03,34.8
+PROD_0755,Sports,193.07,7,Used - Good,3.9,15.09,0.97,121.94
+PROD_0756,Electronics,594.43,21,Used - Like New,5.0,11.52,1.15,686.34
+PROD_0757,Sports,213.65,29,Refurbished,3.3,8.92,0.97,144.89
+PROD_0758,Books,28.82,8,Refurbished,5.0,38.33,1.19,29.4
+PROD_0759,Sports,165.11,25,Refurbished,4.7,48.43,0.85,119.67
+PROD_0760,Electronics,594.78,34,New,3.2,33.31,0.92,532.21
+PROD_0761,Sports,163.83,10,Used - Good,4.7,47.05,1.19,135.71
+PROD_0762,Electronics,616.42,45,Used - Good,3.9,6.63,1.09,455.03
+PROD_0763,Books,24.32,5,Used - Good,4.8,9.54,1.16,20.66
+PROD_0764,Books,20.06,17,New,4.7,7.45,1.05,23.93
+PROD_0765,Beauty,63.62,6,Used - Like New,3.7,29.97,1.18,63.56
+PROD_0766,Electronics,438.63,32,Refurbished,4.3,21.02,1.09,377.63
+PROD_0767,Books,17.73,40,New,4.4,47.24,0.95,19.96
+PROD_0768,Books,25.75,9,Used - Good,3.1,19.1,0.99,14.94
+PROD_0769,Sports,225.31,27,Used - Like New,4.4,40.82,0.96,196.09
+PROD_0770,Home & Kitchen,138.05,23,Used - Good,3.3,48.63,0.94,80.02
+PROD_0771,Home & Kitchen,125.54,33,Used - Like New,4.9,24.0,1.12,135.69
+PROD_0772,Sports,243.69,49,New,4.2,31.62,0.91,243.35
+PROD_0773,Beauty,38.33,37,Refurbished,4.5,28.16,1.02,31.37
+PROD_0774,Sports,259.64,15,Refurbished,3.2,17.84,0.82,152.7
+PROD_0775,Sports,167.32,44,New,3.1,30.47,0.89,144.11
+PROD_0776,Fashion,95.57,12,New,3.7,16.09,1.14,116.67
+PROD_0777,Books,24.56,38,New,3.5,32.98,1.14,29.08
+PROD_0778,Fashion,73.51,45,Used - Good,3.5,32.72,1.13,54.49
+PROD_0779,Sports,183.72,10,Used - Like New,4.9,5.96,1.15,198.18
+PROD_0780,Books,21.36,9,Refurbished,4.9,5.69,1.17,19.98
+PROD_0781,Home & Kitchen,137.33,34,New,4.4,43.42,1.03,155.51
+PROD_0782,Sports,156.27,49,Refurbished,3.1,34.89,0.85,99.65
+PROD_0783,Electronics,576.51,40,Refurbished,3.2,17.71,1.12,451.25
+PROD_0784,Electronics,585.2,9,Used - Like New,4.1,41.72,0.99,515.9
+PROD_0785,Beauty,40.17,10,Used - Like New,3.6,6.28,0.94,31.48
+PROD_0786,Books,29.01,17,Refurbished,3.1,29.71,0.91,18.63
+PROD_0787,Sports,199.05,12,Used - Like New,3.5,7.6,0.93,159.85
+PROD_0788,Electronics,406.3,23,Refurbished,3.5,21.41,0.84,259.43
+PROD_0789,Electronics,448.69,20,Refurbished,4.2,21.1,1.0,353.46
+PROD_0790,Sports,232.57,38,Used - Like New,4.5,42.81,1.09,237.48
+PROD_0791,Sports,163.8,12,Used - Like New,4.6,41.27,0.89,129.99
+PROD_0792,Sports,179.18,30,Refurbished,3.1,6.17,0.81,102.61
+PROD_0793,Beauty,59.04,35,Refurbished,4.7,37.1,1.02,51.63
+PROD_0794,Home & Kitchen,111.94,33,Used - Good,3.2,26.1,1.14,75.08
+PROD_0795,Home & Kitchen,166.03,46,Refurbished,3.3,6.3,0.88,100.98
+PROD_0796,Home & Kitchen,154.52,9,Used - Good,3.2,18.84,0.85,80.38
+PROD_0797,Electronics,515.64,41,Used - Like New,3.6,44.56,0.9,375.34
+PROD_0798,Electronics,456.1,11,New,3.3,46.6,0.92,434.77
+PROD_0799,Beauty,44.98,41,Used - Like New,4.3,6.87,1.07,41.8
+PROD_0800,Sports,243.28,6,Refurbished,3.4,23.69,1.09,190.16
+PROD_0801,Home & Kitchen,176.13,37,Refurbished,4.0,15.03,1.1,154.78
+PROD_0802,Home & Kitchen,152.42,31,Refurbished,3.3,20.63,1.17,128.9
+PROD_0803,Beauty,40.28,9,Used - Like New,4.6,45.33,0.91,34.16
+PROD_0804,Electronics,350.87,40,Refurbished,3.7,39.4,0.83,238.01
+PROD_0805,Fashion,77.47,19,New,4.6,43.34,1.09,97.78
+PROD_0806,Sports,149.67,21,Used - Good,4.1,7.97,0.81,100.62
+PROD_0807,Home & Kitchen,121.07,18,Refurbished,4.7,23.06,0.89,86.54
+PROD_0808,Books,26.92,22,New,4.6,17.75,0.87,27.99
+PROD_0809,Fashion,69.23,37,Used - Good,3.7,33.63,1.2,55.08
+PROD_0810,Fashion,90.5,7,Used - Good,3.0,48.06,1.19,67.71
+PROD_0811,Beauty,36.54,42,Refurbished,3.6,25.6,1.19,32.44
+PROD_0812,Home & Kitchen,151.65,21,Used - Like New,4.6,41.91,1.11,162.69
+PROD_0813,Beauty,45.3,25,Used - Like New,4.5,35.16,0.8,33.16
+PROD_0814,Beauty,41.14,11,Used - Good,3.1,28.65,0.95,25.86
+PROD_0815,Home & Kitchen,177.5,6,Used - Good,3.7,25.86,0.98,109.53
+PROD_0816,Home & Kitchen,193.2,33,New,3.7,5.84,1.09,231.7
+PROD_0817,Books,19.46,21,New,4.6,7.28,0.84,18.44
+PROD_0818,Beauty,54.48,9,Used - Good,3.6,19.48,1.18,39.32
+PROD_0819,Sports,163.89,48,Used - Good,3.2,39.22,0.96,102.05
+PROD_0820,Sports,235.56,43,Refurbished,4.3,40.75,1.12,215.18
+PROD_0821,Beauty,48.12,9,New,4.8,23.25,0.8,44.21
+PROD_0822,Electronics,414.69,23,Used - Good,4.6,11.99,1.16,338.0
+PROD_0823,Beauty,50.44,28,New,4.2,31.07,0.94,54.08
+PROD_0824,Fashion,76.42,36,New,4.3,45.55,1.15,101.81
+PROD_0825,Beauty,41.29,11,New,4.2,46.06,1.05,48.71
+PROD_0826,Electronics,454.21,8,New,3.5,49.08,0.87,409.27
+PROD_0827,Fashion,103.6,33,Used - Like New,3.1,33.8,1.2,104.05
+PROD_0828,Electronics,541.46,13,Refurbished,4.9,10.11,1.18,514.99
+PROD_0829,Home & Kitchen,135.96,48,New,4.4,36.5,0.95,151.63
+PROD_0830,Home & Kitchen,114.52,9,Used - Like New,3.8,6.13,1.16,112.9
+PROD_0831,Fashion,86.56,22,New,4.0,25.19,0.91,85.73
+PROD_0832,Sports,187.53,21,Used - Like New,4.6,37.24,1.14,195.65
+PROD_0833,Fashion,67.46,38,Used - Like New,3.1,31.07,1.09,58.85
+PROD_0834,Electronics,498.55,9,Used - Good,3.5,10.01,0.99,294.34
+PROD_0835,Beauty,58.34,17,Refurbished,4.9,14.63,1.0,51.09
+PROD_0836,Sports,152.32,26,Used - Good,4.3,25.07,1.19,119.14
+PROD_0837,Sports,199.1,27,Used - Good,3.0,37.66,1.08,126.64
+PROD_0838,Fashion,58.81,41,Used - Like New,3.0,38.7,0.99,48.33
+PROD_0839,Books,18.45,44,Used - Good,3.2,5.01,1.16,12.81
+PROD_0840,Electronics,555.1,35,Used - Like New,4.3,6.39,1.01,513.1
+PROD_0841,Fashion,81.83,23,New,4.5,22.91,0.96,91.36
+PROD_0842,Books,19.78,47,Used - Like New,4.7,46.1,1.19,21.31
+PROD_0843,Fashion,58.34,24,Used - Like New,3.7,34.77,0.86,42.52
+PROD_0844,Home & Kitchen,155.82,35,New,3.4,5.96,0.99,164.77
+PROD_0845,Beauty,62.35,23,Used - Like New,4.5,9.33,1.14,63.79
+PROD_0846,Books,23.49,44,New,3.8,30.76,0.94,24.85
+PROD_0847,Sports,177.98,45,New,3.5,14.17,0.92,178.96
+PROD_0848,Fashion,64.85,30,Refurbished,4.1,33.43,1.1,54.53
+PROD_0849,Home & Kitchen,110.2,37,Used - Good,3.8,35.46,0.99,72.12
+PROD_0850,Fashion,76.83,24,Refurbished,3.6,48.97,0.81,46.55
+PROD_0851,Home & Kitchen,144.03,5,Used - Like New,4.0,6.02,1.14,142.71
+PROD_0852,Electronics,390.56,35,New,4.4,17.92,1.09,503.67
+PROD_0853,Electronics,579.7,11,Used - Like New,4.4,27.69,1.19,645.79
+PROD_0854,Books,32.45,28,New,3.3,25.32,1.16,37.29
+PROD_0855,Fashion,80.76,28,Refurbished,3.1,31.18,1.03,60.77
+PROD_0856,Books,30.0,36,Refurbished,3.8,9.91,1.02,23.72
+PROD_0857,Sports,185.25,5,Used - Good,3.6,36.17,1.15,140.62
+PROD_0858,Fashion,92.59,34,Used - Good,3.3,7.18,1.12,63.84
+PROD_0859,Electronics,419.25,47,Used - Like New,3.5,36.55,0.85,288.12
+PROD_0860,Fashion,67.13,6,Used - Like New,3.2,18.6,0.84,46.53
+PROD_0861,Books,32.26,7,Used - Like New,4.6,17.25,1.0,29.6
+PROD_0862,Books,26.92,43,Used - Like New,4.6,40.65,1.15,27.6
+PROD_0863,Fashion,79.69,10,New,4.2,38.02,1.0,92.78
+PROD_0864,Books,18.48,9,Used - Good,3.3,29.85,1.02,12.49
+PROD_0865,Sports,204.01,34,New,3.4,8.72,1.06,227.28
+PROD_0866,Home & Kitchen,107.36,27,New,3.3,36.65,1.12,126.03
+PROD_0867,Beauty,60.34,45,Used - Like New,4.7,16.47,0.98,53.91
+PROD_0868,Sports,233.09,11,Used - Good,4.3,26.82,1.11,168.92
+PROD_0869,Books,19.26,19,New,4.0,17.02,1.18,25.56
+PROD_0870,Sports,213.45,26,New,4.5,17.67,1.1,282.04
+PROD_0871,Electronics,356.99,25,Refurbished,4.2,9.27,0.9,239.33
+PROD_0872,Books,18.76,22,Used - Good,4.5,32.39,0.81,12.46
+PROD_0873,Beauty,56.07,48,Used - Like New,4.6,39.76,0.83,43.45
+PROD_0874,Beauty,45.88,11,Used - Good,3.6,46.89,0.83,24.21
+PROD_0875,Sports,202.07,48,Used - Good,4.5,41.47,1.19,162.9
+PROD_0876,Fashion,75.59,13,Used - Like New,4.9,19.77,1.02,72.34
+PROD_0877,Beauty,52.02,14,Used - Good,4.0,32.34,0.8,26.9
+PROD_0878,Sports,163.98,7,Used - Good,5.0,18.42,1.06,123.61
+PROD_0879,Sports,183.75,5,Used - Good,4.3,27.6,1.12,139.42
+PROD_0880,Books,31.08,24,New,4.8,12.44,0.86,32.35
+PROD_0881,Sports,162.18,31,Refurbished,4.6,17.79,1.17,161.08
+PROD_0882,Beauty,37.31,13,Used - Good,3.3,17.29,1.19,26.34
+PROD_0883,Books,24.57,17,Used - Good,4.0,8.79,0.83,13.45
+PROD_0884,Home & Kitchen,151.35,23,Used - Like New,3.8,41.0,0.88,112.91
+PROD_0885,Electronics,495.42,46,New,4.8,6.73,0.92,546.23
+PROD_0886,Electronics,442.46,35,Used - Good,4.0,43.36,0.97,281.34
+PROD_0887,Sports,213.93,39,Used - Like New,3.2,18.83,1.07,192.58
+PROD_0888,Home & Kitchen,153.57,23,New,4.5,28.31,0.96,164.07
+PROD_0889,Sports,199.22,31,Used - Good,3.5,22.84,0.82,108.53
+PROD_0890,Sports,187.84,46,Used - Like New,3.9,15.68,1.04,178.69
+PROD_0891,Sports,186.88,17,Used - Good,3.1,39.56,1.1,121.2
+PROD_0892,Electronics,647.59,48,New,3.1,8.15,1.0,646.98
+PROD_0893,Electronics,573.76,23,New,4.5,47.16,0.89,576.06
+PROD_0894,Home & Kitchen,164.78,6,Used - Good,4.1,22.71,0.94,100.51
+PROD_0895,Electronics,500.65,18,Used - Good,3.5,10.73,1.08,352.24
+PROD_0896,Sports,254.0,13,Used - Good,4.0,25.81,1.18,205.62
+PROD_0897,Beauty,48.44,40,New,4.2,25.59,1.2,64.18
+PROD_0898,Sports,227.75,33,Used - Good,3.4,25.88,1.15,163.8
+PROD_0899,Electronics,543.13,28,Refurbished,3.2,40.37,0.98,395.63
+PROD_0900,Beauty,54.56,40,Refurbished,3.9,6.79,1.09,44.62
+PROD_0901,Books,24.07,11,Refurbished,4.3,31.75,1.06,20.35
+PROD_0902,Fashion,80.29,48,Used - Good,3.9,49.13,1.03,53.25
+PROD_0903,Home & Kitchen,137.89,13,New,4.2,15.07,0.94,142.77
+PROD_0904,Home & Kitchen,155.85,45,New,4.3,18.51,1.0,178.6
+PROD_0905,Home & Kitchen,113.43,20,Refurbished,5.0,15.16,0.86,83.18
+PROD_0906,Fashion,93.4,6,Used - Good,4.0,34.13,0.97,59.11
+PROD_0907,Sports,183.41,43,Used - Like New,4.9,47.84,1.1,185.45
+PROD_0908,Books,27.87,45,Refurbished,3.8,47.16,0.89,18.5
+PROD_0909,Home & Kitchen,157.6,43,Refurbished,4.2,16.11,1.06,131.03
+PROD_0910,Fashion,59.92,18,Used - Good,3.2,22.28,1.14,41.73
+PROD_0911,Fashion,66.48,12,Used - Like New,4.3,42.92,0.96,59.19
+PROD_0912,Fashion,68.86,28,New,3.2,12.38,0.95,65.66
+PROD_0913,Fashion,95.23,9,Used - Good,4.9,37.98,1.19,79.55
+PROD_0914,Sports,225.62,46,Used - Good,4.3,49.65,0.89,137.22
+PROD_0915,Fashion,73.03,11,Refurbished,4.8,36.31,1.03,64.79
+PROD_0916,Beauty,57.21,40,Used - Like New,3.5,23.19,1.17,56.49
+PROD_0917,Books,27.34,13,New,3.2,11.32,1.01,27.0
+PROD_0918,Fashion,70.61,22,Refurbished,3.8,20.54,0.93,47.83
+PROD_0919,Home & Kitchen,107.49,10,New,3.8,15.56,1.05,120.13
+PROD_0920,Beauty,44.66,38,New,3.7,44.17,1.03,51.04
+PROD_0921,Books,20.1,36,Used - Good,4.9,38.62,1.1,16.63
+PROD_0922,Home & Kitchen,129.79,33,New,4.3,45.39,0.85,127.21
+PROD_0923,Sports,172.6,18,Used - Like New,3.1,9.0,1.17,167.65
+PROD_0924,Beauty,35.82,14,New,5.0,10.48,1.02,45.48
+PROD_0925,Books,23.68,45,Used - Good,4.7,49.63,0.94,15.97
+PROD_0926,Home & Kitchen,163.54,29,Used - Good,3.6,20.16,0.89,90.98
+PROD_0927,Home & Kitchen,158.22,46,Used - Good,4.3,5.73,0.86,94.74
+PROD_0928,Books,23.73,33,Used - Like New,3.6,38.18,0.96,20.13
+PROD_0929,Home & Kitchen,124.32,9,Used - Like New,4.0,26.06,1.17,124.86
+PROD_0930,Home & Kitchen,114.36,40,Used - Good,4.5,47.62,0.8,74.31
+PROD_0931,Books,18.5,47,New,4.0,21.16,1.19,23.83
+PROD_0932,Electronics,633.63,44,Used - Like New,4.3,37.01,1.04,605.22
+PROD_0933,Home & Kitchen,128.72,48,Used - Good,4.9,26.33,1.19,104.35
+PROD_0934,Fashion,81.05,47,Refurbished,4.6,36.74,0.86,55.46
+PROD_0935,Home & Kitchen,165.83,36,Used - Good,4.2,31.84,0.86,99.22
+PROD_0936,Sports,192.89,9,Used - Good,3.1,9.49,1.08,124.9
+PROD_0937,Fashion,88.42,40,Used - Good,4.1,39.66,0.96,54.08
+PROD_0938,Books,29.79,45,Used - Like New,3.7,11.52,0.91,23.18
+PROD_0939,Fashion,66.02,34,Used - Like New,4.3,13.93,0.87,54.22
+PROD_0940,Beauty,61.66,9,Refurbished,4.0,6.58,0.86,40.35
+PROD_0941,Electronics,404.02,6,Used - Like New,4.9,47.54,0.95,376.0
+PROD_0942,Beauty,58.0,35,Used - Like New,3.9,37.77,0.83,41.86
+PROD_0943,Beauty,50.02,25,New,3.8,5.43,0.81,44.33
+PROD_0944,Books,21.77,41,New,4.9,10.92,1.06,28.33
+PROD_0945,Fashion,92.79,21,Refurbished,3.6,39.02,1.14,79.13
+PROD_0946,Electronics,619.58,35,Used - Like New,3.3,13.33,0.83,442.83
+PROD_0947,Home & Kitchen,190.66,18,New,3.4,19.31,0.97,186.68
+PROD_0948,Home & Kitchen,155.23,45,Used - Good,4.8,38.75,1.13,124.56
+PROD_0949,Beauty,56.38,6,Used - Like New,3.1,32.41,0.96,45.56
+PROD_0950,Electronics,445.26,10,Used - Like New,4.1,23.28,0.99,384.67
+PROD_0951,Books,32.3,38,Refurbished,4.3,41.18,1.2,30.76
+PROD_0952,Beauty,46.02,44,New,3.8,20.54,0.88,45.5
+PROD_0953,Books,25.58,27,Used - Like New,5.0,44.57,1.19,30.2
+PROD_0954,Books,27.66,12,New,4.7,45.4,1.02,34.5
+PROD_0955,Books,19.13,15,Refurbished,4.0,17.5,0.84,12.26
+PROD_0956,Home & Kitchen,159.28,42,Used - Good,4.8,15.27,1.0,109.17
+PROD_0957,Electronics,648.0,29,Used - Good,4.5,42.6,1.04,443.42
+PROD_0958,Home & Kitchen,151.51,37,Used - Like New,4.9,42.68,0.92,131.98
+PROD_0959,Books,20.99,34,Used - Good,4.6,11.46,1.02,14.36
+PROD_0960,Electronics,600.76,16,Used - Like New,3.7,33.5,1.09,539.13
+PROD_0961,Home & Kitchen,184.36,42,New,4.4,22.45,0.81,172.5
+PROD_0962,Sports,250.32,17,Used - Like New,4.6,21.96,0.87,205.16
+PROD_0963,Electronics,521.65,44,New,4.5,26.33,1.02,614.32
+PROD_0964,Home & Kitchen,188.49,47,Used - Good,3.8,9.14,0.84,104.89
+PROD_0965,Sports,202.12,24,Refurbished,5.0,39.62,0.84,139.09
+PROD_0966,Home & Kitchen,163.09,44,New,3.4,41.04,1.09,187.83
+PROD_0967,Books,21.0,40,Refurbished,3.4,27.38,0.86,13.07
+PROD_0968,Electronics,557.3,36,Refurbished,3.7,26.2,1.09,461.27
+PROD_0969,Fashion,76.71,39,Refurbished,4.0,7.84,0.9,52.61
+PROD_0970,Electronics,601.85,13,Used - Like New,3.0,7.35,0.85,402.03
+PROD_0971,Fashion,60.32,5,Refurbished,4.2,11.31,1.03,48.64
+PROD_0972,Books,27.72,37,Refurbished,3.1,7.44,0.99,20.09
+PROD_0973,Beauty,36.82,32,Used - Good,3.7,47.64,1.18,27.78
+PROD_0974,Electronics,643.3,44,Used - Like New,4.7,11.54,1.17,716.66
+PROD_0975,Beauty,56.92,17,Refurbished,3.7,23.32,1.12,45.59
+PROD_0976,Books,17.62,11,New,3.3,27.55,1.12,20.18
+PROD_0977,Fashion,82.26,27,Refurbished,3.7,7.97,1.18,75.2
+PROD_0978,Fashion,58.37,49,Used - Good,3.5,47.22,1.06,41.07
+PROD_0979,Fashion,79.83,9,Used - Like New,4.7,34.85,1.02,75.88
+PROD_0980,Electronics,619.13,24,Used - Like New,4.1,27.63,0.99,572.12
+PROD_0981,Home & Kitchen,170.84,18,Used - Like New,4.6,15.36,0.9,143.0
+PROD_0982,Electronics,628.32,14,Used - Good,4.0,28.97,1.14,451.98
+PROD_0983,Electronics,560.87,25,Used - Good,3.6,25.82,1.06,361.63
+PROD_0984,Fashion,87.43,34,Refurbished,3.7,15.03,1.12,74.6
+PROD_0985,Electronics,525.65,15,Used - Good,4.3,23.95,1.13,423.27
+PROD_0986,Books,24.66,48,Used - Good,3.6,22.2,0.8,12.46
+PROD_0987,Fashion,82.12,18,Used - Good,4.9,44.95,1.12,68.43
+PROD_0988,Beauty,40.73,37,Refurbished,3.3,24.48,0.89,26.37
+PROD_0989,Beauty,61.42,7,Used - Like New,4.8,41.64,0.84,50.66
+PROD_0990,Beauty,39.54,44,Used - Like New,4.9,40.13,1.17,43.61
+PROD_0991,Beauty,44.1,31,Refurbished,3.2,11.56,1.19,36.41
+PROD_0992,Electronics,395.99,40,New,3.2,43.63,0.91,368.61
+PROD_0993,Home & Kitchen,174.57,24,Used - Good,3.3,25.76,1.03,112.8
+PROD_0994,Sports,145.06,20,Refurbished,4.4,40.07,0.85,104.95
+PROD_0995,Home & Kitchen,154.64,40,Refurbished,3.2,45.28,0.97,108.07
+PROD_0996,Books,18.7,47,Used - Like New,4.3,8.88,1.04,18.5
+PROD_0997,Beauty,63.36,31,New,4.5,49.22,0.94,71.54
+PROD_0998,Books,28.58,24,Used - Good,3.2,30.8,1.2,20.39
+PROD_0999,Home & Kitchen,166.93,37,New,3.4,32.48,0.85,147.89

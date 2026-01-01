@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.env
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+uploads/*
+!uploads/.gitkeep
+*.log
+logs/
+
+# ML model files (agar locally trained models save karte hain)
+ml/models/*.joblib
+ml/models/model_metadata.json
+
+# Flask/Django
+instance/
+.webassets-cache
+db.sqlite3
+local_settings.py
